@@ -1,0 +1,22 @@
+# TS Tracer — Python dependencies
+#
+# Pinned to the versions found in the project's original bundled .venv
+# (which should NOT be committed/shared — see note in README / .gitignore).
+# Tested against Python 3.12 and 3.13.
+#
+# Install with:
+#   pip install -r requirements.txt
+#
+# Tesseract OCR itself is a separate system binary, not a pip package:
+#   Windows: https://github.com/UB-Mannheim/tesseract/wiki  (set TESSERACT_PATH in config/.env)
+#   Linux:   sudo apt install tesseract-ocr
+#   macOS:   brew install tesseract
+
+telethon==1.43.2
+python-dotenv==1.2.2
+pytesseract==0.3.13
+Pillow==12.2.0
+PyQt6==6.11.0
+qasync==0.28.0
+networkx==3.6.1
+numpy==2.4.6

@@ -1,0 +1,25 @@
+# Secrets — never commit/zip/share these
+config/.env
+config/*.session
+config/*.session-journal
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+
+# Data (contains real scraped intelligence — decide per-case whether this
+# should be tracked; excluded by default so it's not accidentally shared)
+data/threat_intel.db
+data/*.graphml
+
+# OS / editor noise
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
